@@ -16,6 +16,7 @@ The links that have stamps will feature them.
         <a target="_blank" href="https://www.youtube.com/@speedweed683"><img src="img/Long-stamp-purple-Fleam-channel.gif" alt="Fleambo youtube stamp love love"></a>
          <a target="_blank" href="https://www.artstation.com/mythicaliron"><img src="img/Artstation-stamp.gif" alt="Artstation woo"></a>
 <br><br>
+    <a target="_blank" class="link" href="https://fleampy2026birthday.netlify.app/">Minecraft Figura avatars and a PNGtuber for Fleam birthday 2026</a> <br>
     <a target="_blank" class="link" href="https://printablegoodiesforfleam.netlify.app/">Printable goodies for Fleam birthday</a> <br>
     <a target="_blank" class="link" href="https://fleambo20252026newyear.netlify.app/">Fleam new year with baubles</a> <br>
     <a target="_blank" class="link" href="https://fleamgift2024.netlify.app/">Fleam gift with cards</a> <br>
