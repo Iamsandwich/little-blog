@@ -1,5 +1,14 @@
 <div class="post">
+Playlists:
+<div class="video">All games <br>  <iframe width="560" height="315" src="https://www.youtube.com/embed/videoseries?si=DDO2KMraLNmD7u3Y&amp;list=PLfPgUtm6fmL4" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div>
+<div class="video">Minecraft <br> <iframe width="560" height="315" src="https://www.youtube.com/embed/videoseries?si=EExnyQhNOM0ENItO&amp;list=PLfS02phV_YlI" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div>
+<div class="video">Kirby <br> <iframe width="560" height="315" src="https://www.youtube.com/embed/videoseries?si=2ui5uC1o0dqcal7Z&amp;list=PLBQ_Lz7RgyAk" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div>
+<div class="video">Stepmania <br> <iframe width="560" height="315" src="https://www.youtube.com/embed/videoseries?si=LbzSPkBfVq-bSLEE&amp;list=PLIjT-Sr8IcKM" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div>
+<div class="video">Glass Masquarade <br> <iframe width="560" height="315" src="https://www.youtube.com/embed/videoseries?si=GoB0xFM_Q6xpX7GG&amp;list=PLFaZzPcDujmo" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div>
+</div>
 
+<div class="post">
+Videos:
 <div class="video">Stepmania and Glass Masquearade <iframe width="560" height="315" src="https://www.youtube.com/embed/l-q6KEbBKaM?si=krlLaERA-aVWYxC8" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div>
 <div class="video">Badly playing Stepmania <iframe width="560" height="315" src="https://www.youtube.com/embed/pt56m6m-EPE?si=748vyA1LvqPVc4Qe" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div>
 <div class="video">Watching Fleam Stream, testing PNGtuber <iframe width="560" height="315" src="https://www.youtube.com/embed/StdLUY-XCcs?si=VpwuFgANFevGAtVA" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div>
@@ -11,11 +20,18 @@
 <div class="video">TW:Arachnophobia, glass masquarade 2_11_26 <iframe width="560" height="315" src="https://www.youtube.com/embed/WLtuXHhqaJc?si=mXFeG_XSAL6GGho5" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div>
 <div class="video">TW:Arachnophobia, glass masquarade 5_11_26 <iframe width="560" height="315" src="https://www.youtube.com/embed/fwMZfMATc0g?si=Yt5uczQ3D0NllHOb" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div>
 <div class="video">TW:Arachnophobia, Kirby's Adventure 16_11_26 <iframe width="560" height="315" src="https://www.youtube.com/embed/2Km3oKxK6RA?si=IKKVO8cQMQhCu2mT" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div>
+<div class="video">TW:Arachnophobia gmod 17_11_26  <iframe width="560" height="315" src="https://www.youtube.com/embed/HLQhuf6VVGs?si=8i1h59ZWcqwHg6B5" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div>
+<div class="video">Overchess 30_11_26 <iframe width="560" height="315" src="https://www.youtube.com/embed/j71pogF-UUo?si=fO6PvvJmVaCwbQv7" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div>
+<div class="video">Minecraft alpha 1_2_6 || 02_12_26 || Pt_1 <iframe width="560" height="315" src="https://www.youtube.com/embed/1Koe2Pz3p2k?si=5dAb1dKC9fQrBeT_" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div>
+<div class="video">Minecraft alpha 1_2_6 || 02_12_26 || Pt_2 <iframe width="560" height="315" src="https://www.youtube.com/embed/08px2FjLFFQ?si=zr-iIIoWlIp5WkW9" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div>
+<div class="video"></div>
+<div class="video"></div>
+<div class="video"></div>
 
 
 
 
 
 
-</div></div>
+</div>
 
